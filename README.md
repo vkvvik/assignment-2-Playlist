@@ -3,7 +3,7 @@
 ## 1. What the program does (3 to 5 sentences) and the diagram.
 This program is the core of a music app. It has artists, songs and playlists. A song belongs to one artist and counts its plays and likes. A playlist keeps songs in order, and one song can be in several playlists. Wrong input doesn't crash the program.
 
-![Class diagram](docs/diagram.png)
+![Class diagram](docs/screenshots/diagram.png)
 
 
 ## 2. How to compile and run; screenshots of the Main output and of all tests passing.
@@ -19,7 +19,7 @@ Main output:
 
 Tests:
 
-![Tests](docs/screenshots/tests.png)
+![Tests](docs/screenshots/test1.png)
 
 
 ## 3. Questions
